@@ -1190,3 +1190,9 @@ a:hover {
         padding: 20px;
     }
 }
+.logo {
+    width: 280px;
+    height: auto;
+    object-fit: contain;
+    display: block;
+}
